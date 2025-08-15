@@ -1,0 +1,51 @@
+name: clean_news_app
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.8.0'
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^8.1.6
+
+  # Dependency Injection
+  get_it: ^7.7.0
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # HTTP Client
+  dio: ^5.4.3+1
+
+  # Image Caching
+  cached_network_image: ^3.3.1
+
+  # Internationalization
+  intl: ^0.19.0
+
+  # Material Design Icons
+  cupertino_icons: ^1.0.6
+
+
+  url_launcher: ^6.1.11
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting
+  flutter_lints: ^3.0.0
+
+  # Testing
+  bloc_test: ^9.1.7
+  mockito: ^5.4.4
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
